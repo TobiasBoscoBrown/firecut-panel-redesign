@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/ChangeRail.tsx","./src/components/Panel.tsx","./src/components/PremiereChrome.tsx","./src/components/Primitives.tsx","./src/components/Waveform.tsx","./src/lib/icons.tsx","./src/lib/waveform.ts","./src/tools/OtherTools.tsx","./src/tools/SilenceTool.tsx"],"version":"5.9.3"}
